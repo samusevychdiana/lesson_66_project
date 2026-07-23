@@ -1,0 +1,26 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1e293b;
+    height: 100vh;
+    width: 80px;
+    color: #718198;
+    padding-top: 20px;
+}
+
+.bi-hexagon-fill {
+    width: 60px;
+    height: 60px;
+    color: #3b84ea;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #323e50;
+    align-items: center;
+}

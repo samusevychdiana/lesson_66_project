@@ -134,23 +134,285 @@
         color: #636d77;
     }
 
+    .bi-wallet2 {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        color: #3c68cb;
+        background-color: #dbeaff;
+        font-size: 25px;
+        border-radius: 10px;
+    }
+
+    .bi-check2-circle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        color: #49916c;
+        background-color: #dcfbeb;
+        font-size: 25px;
+        border-radius: 10px;
+    }
+
+    .bi-clock-history {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        color: #bb7e25;
+        background-color: #fef3c5;
+        font-size: 25px;
+        border-radius: 10px;
+    }
+
+    .bi-star-fill {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        color: #c026d2;
+        background-color: #f8e9fc;
+        font-size: 25px;
+        border-radius: 10px;
+    }
+
+    .card p {
+        font-size: 14px;
+        font-weight: 600;
+        color: #737c83;
+    }
+
+    .card h3 {
+        color: #0c0a1f;
+        font-size: 20px;
+        font-weight: 600;
+    }
+
     .cards {
         display: flex;
         flex-direction: column;
         gap: 15px;
-        margin-left: 20px;
-        margin-right: 20px;
     }
 
     .card {
+        padding: 15px 15px;
+        background-color: #ffffff;
+        border-radius: 10px !important;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05) !important;
+        border: solid 2px #e7e8ec !important;
+        margin-left: 20px;
+        margin-right: 20px;
 
     }
 
-    .bi-wallet2 {
-        color: #3c68cb;
-        background-color: #dbeaff;
-        font-size: 25px;
-        padding: 10px;
+    .files {
+        padding: 20px 15px;
+        background-color: #ffffff;
         border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        border: solid 2px #e7e8ec;
+        margin: 20px;
+    }
+
+    .files-title {
+        display: flex;
+        gap: 65px;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .files-title h2 {
+        font-size: 16px;
+        color: #000010;
+        font-weight: 600;
+    }
+
+    .bi-folder {
+        font-size: 15px;
+        color: #636d77;
+    }
+
+    .file {
+        display: flex;
+        margin-bottom: 10px;
+        border-bottom: solid 1px #ebebeb;
+
+    }
+
+    .bi-file-earmark-pdf {
+        color: #e74844;
+        font-size: 20px;
+        margin-right: 10px;
+    }
+
+    .file p {
+        font-size: 14px;
+        color: #000010;
+    }
+
+    .bi-download {
+        color: #636d77;
+        font-size: 20px;
+    }
+
+    .bi-trash3 {
+        color: #636d77;
+        font-size: 20px;
+    }
+
+    .icons {
+        display: flex;
+        gap: 15px;
+        margin-left: auto;
+        margin-right: 10px;
+    }
+
+    .bi-file-earmark-image {
+        color: #4281e0;
+        font-size: 20px;
+        margin-right: 10px;
+    }
+
+    .bi-file-earmark-code {
+        color: #1fa67b;
+        font-size: 20px;
+        margin-right: 10px;
+    }
+
+    .bi-file-earmark-zip {
+        color: #ffb74b;
+        font-size: 20px;
+        margin-right: 10px;
+    }
+
+    .file2 {
+        display: flex;
+
+    }
+
+    .file2 p {
+        font-size: 14px;
+        color: #000010;
+    }
+    
+    .status {
+        padding: 20px 15px;
+        background-color: #ffffff;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+        border: solid 2px #e7e8ec;
+        margin: 20px;
+    }
+
+    .status-title {
+        display: flex;
+        gap: 45px;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .status-title h2 {
+        font-size: 16px;
+        color: #000010;
+        font-weight: 600;
+    }
+
+    .bi-list-check {
+        font-size: 15px;
+        color: #636d77;
+    }
+
+    .status-item {
+        display: flex;
+        margin-bottom: 10px;
+        border-bottom: solid 1px #ebebeb;
+
+    }
+
+    .bi-heart-fill {
+        color: #e74844;
+        font-size: 20px;
+        margin-right: 10px;
+    }
+
+    .status-item p {
+        font-size: 14px;
+        color: #000010;
+    }
+
+    .bi-heart {
+        color: #636d77;
+        font-size: 20px;
+        margin-right: 10px;
+    }
+
+    .status-item2 {
+        display: flex;
+
+    }
+
+    .status-item2 p {
+        font-size: 14px;
+        color: #000010;
+    }
+
+    .badge-success {
+        display: inline-flex;
+        padding: 5px 5px;
+        background-color: #ddf9ea;
+        border-radius: 25px;
+        margin-left: auto;
+    }
+
+    .bi-check-circle-fill {
+        color: #1fa67b;
+        margin-right: 5px;
+    }
+
+    .badge-success p {
+        font-size: 14px;
+        color: #1fa67b;
+    }
+
+    .badge-process {
+        display: inline-flex;
+        padding: 5px 5px;
+        background-color: #d9ecfa;
+        border-radius: 25px;
+        margin-left: auto;
+    }
+
+    .bi-arrow-repeat {
+        color: #476cb0;
+        margin-right: 5px;
+    }
+
+    .badge-process p {
+        font-size: 14px;
+        color: #476cb0;
+    }
+
+    .badge-warning {
+        display: inline-flex;
+        padding: 5px 5px;
+        background-color: #fff5c5;
+        border-radius: 25px;
+        margin-left: auto;
+    }
+
+    .bi-exclamation-triangle-fill {
+        color: #c9751d;
+        margin-right: 5px;
+    }
+
+    .badge-warning p {
+        font-size: 14px;
+        color: #c9751d;
     }
 }
